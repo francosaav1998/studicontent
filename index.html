@@ -367,6 +367,7 @@
                         <p class="plan-badge">Acceso completo</p>
                         <h3>Curso + Aplicación</h3>
                         <p class="price">$20 <small>USD · pago único</small></p>
+                        <p class="offer-note">El precio está en dólares. Hotmart lo convierte a tu moneda al pagar: en Chile, cerca de $22.000 CLP, según el dólar del día.</p>
                         <ul>
                             <li>Acceso al curso completo</li>
                             <li>Carpeta con el panel, lista para desplegar</li>
@@ -396,6 +397,10 @@
                     <details>
                         <summary>¿Es un solo pago?</summary>
                         <p>Sí. Pagas $20 USD una sola vez, sin mensualidades.</p>
+                    </details>
+                    <details>
+                        <summary>¿Por qué el total aparece en pesos y no es exactamente $20?</summary>
+                        <p>El precio está fijado en dólares y Hotmart, la plataforma de pago, lo convierte a la moneda de tu país. Usa su propio tipo de cambio, que incluye costos de conversión, así que el total queda un poco por encima del dólar que ves en buscadores y cambia con los días. En Chile son cerca de $22.000 CLP. El monto exacto aparece en la página de pago antes de que confirmes la compra.</p>
                     </details>
                     <details>
                         <summary>¿Cómo recibo la aplicación?</summary>
@@ -624,6 +629,27 @@
             'Curso + Aplicación': { price: 20, checkout: 'https://pay.hotmart.com/T108938882Y?off=kevf54t0' }
         };
 
+        /* Origen del anuncio: las UTM de la visita viajan al checkout.
+           sck es el código que Hotmart muestra en el informe de ventas (máx. 30 caracteres, sin "_"). */
+        const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+        const utm = (() => {
+            const params = new URLSearchParams(location.search);
+            const current = {};
+            UTM_KEYS.forEach(key => { if (params.get(key)) current[key] = params.get(key); });
+            try {
+                if (!Object.keys(current).length) return JSON.parse(sessionStorage.getItem('utm')) || {};
+                sessionStorage.setItem('utm', JSON.stringify(current));
+            } catch (e) { /* sin almacenamiento: valen las UTM de la URL */ }
+            return current;
+        })();
+        const checkoutUrl = base => {
+            const url = new URL(base);
+            UTM_KEYS.forEach(key => { if (utm[key]) url.searchParams.set(key, utm[key]); });
+            const sck = [utm.utm_source, utm.utm_content || utm.utm_campaign].filter(Boolean).join('|').replace(/_/g, '-').slice(0, 30);
+            if (sck) url.searchParams.set('sck', sck);
+            return url.href;
+        };
+
         const cart = document.getElementById('cart');
         const cartOptions = document.getElementById('cart-options');
         const cartIncludes = document.getElementById('cart-includes');
@@ -663,10 +689,10 @@
             });
             cartTotal.textContent = priceText(plan);
             const hasCheckout = Boolean(PLANS[plan].checkout);
-            cartPay.href = hasCheckout ? PLANS[plan].checkout : '#contacto';
+            cartPay.href = hasCheckout ? checkoutUrl(PLANS[plan].checkout) : '#contacto';
             cartPayLabel.textContent = 'Ir al pago';
             cartNote.textContent = hasCheckout
-                ? 'Pago único y seguro. Recibes tu acceso apenas se confirma.'
+                ? 'Pago único y seguro. Hotmart te muestra el total en tu moneda antes de pagar (en Chile, cerca de $22.000 CLP).'
                 : 'Pasarela de pago en configuración: por ahora te llevo al formulario para coordinar tu acceso.';
         }
 

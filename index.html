@@ -98,7 +98,7 @@
                     </h1>
                     <p class="hero-subtitle">Un <strong>curso paso a paso</strong> y la <strong>aplicación</strong> donde Claude genera y ordena el contenido de tus redes, tu canal de YouTube y tu marca personal. Todo por <strong>$20 USD</strong>, pago único.</p>
                     <div class="hero-actions">
-                        <a href="#contacto" class="btn btn-primary btn-lg" data-cta="hero"><span>Quiero el acceso por $20 <span class="caret" aria-hidden="true">_</span></span></a>
+                        <a href="#planes" class="btn btn-primary btn-lg" data-cta="hero"><span>Quiero el acceso por $20 <span class="caret" aria-hidden="true">_</span></span></a>
                         <a href="#como-trabajo" class="btn btn-ghost btn-lg">Ver cómo funciona</a>
                     </div>
                     <ul class="hero-socials" aria-label="Redes en las que trabajo">
@@ -374,7 +374,7 @@
                             <li>Cada video ordenado en la carpeta de su canal</li>
                             <li>Puesta en marcha con vidIQ, canal por canal</li>
                                                     </ul>
-                        <a href="#contacto" class="btn btn-primary btn-lg" data-cta="oferta"><span>Agregar al carrito <span class="caret" aria-hidden="true">_</span></span></a>
+                        <a href="#planes" class="btn btn-primary btn-lg" data-cta="oferta"><span>Agregar al carrito <span class="caret" aria-hidden="true">_</span></span></a>
                         <p class="offer-note">*No incluye las suscripciones a herramientas de terceros (Claude, vidIQ u otras). Necesitas tus propias cuentas y tu propia clave.</p>
                     </article>
                 </div>
@@ -489,7 +489,7 @@
                 <strong id="cart-total">—</strong>
             </div>
 
-            <a href="#contacto" class="btn btn-primary btn-lg" id="cart-pay"><span><span id="cart-pay-label">Ir al pago</span> <span class="caret" aria-hidden="true">_</span></span></a>
+            <a href="https://pay.hotmart.com/T108938882Y?off=ppebgn9m" class="btn btn-primary btn-lg" id="cart-pay"><span><span id="cart-pay-label">Ir al pago</span> <span class="caret" aria-hidden="true">_</span></span></a>
             <p class="cart-note" id="cart-note"></p>
         </div>
     </dialog>
@@ -617,11 +617,11 @@
         termObserver.observe(document.getElementById('terminal'));
 
         /* ---------- Carrito ----------
-           Por cada plan: price (número en USD) y checkout (enlace de pago de Shopify, Stripe, etc.).
+           Por cada plan: price (número en USD) y checkout (enlace de pago de Hotmart, Mercado Pago, etc.).
            Mientras un plan no tenga checkout, "Ir al pago" lleva al formulario para cotizar. */
         const CURRENCY = 'USD';
         const PLANS = {
-            'Curso + Aplicación': { price: 20, checkout: '' }
+            'Curso + Aplicación': { price: 20, checkout: 'https://pay.hotmart.com/T108938882Y?off=ppebgn9m' }
         };
 
         const cart = document.getElementById('cart');
@@ -663,6 +663,7 @@
             });
             cartTotal.textContent = priceText(plan);
             const hasCheckout = Boolean(PLANS[plan].checkout);
+            cartPay.href = hasCheckout ? PLANS[plan].checkout : '#contacto';
             cartPayLabel.textContent = 'Ir al pago';
             cartNote.textContent = hasCheckout
                 ? 'Pago único y seguro. Recibes tu acceso apenas se confirma.'
@@ -673,6 +674,7 @@
             selectPlan(PLANS[plan] ? plan : currentPlan);
             if (typeof cart.showModal === 'function') cart.showModal(); else cart.setAttribute('open', '');
             track('AddToCart', Object.assign({ source: source }, pixelData(currentPlan)));
+            document.querySelector('.nav-cta').textContent = '🛒 Carrito (1)';
         }
         const closeCart = () => cart.close ? cart.close() : cart.removeAttribute('open');
 
@@ -686,14 +688,11 @@
         cart.addEventListener('click', e => { if (e.target === cart) closeCart(); });
 
         cartPay.addEventListener('click', e => {
-            e.preventDefault();
             const plan = PLANS[currentPlan];
             track('InitiateCheckout', Object.assign({ num_items: 1 }, pixelData(currentPlan)));
             closeCart();
-            if (plan.checkout) {
-                window.open(plan.checkout, '_blank', 'noopener');
-                return;
-            }
+            if (plan.checkout) return; // el enlace abre la pasarela en la misma pestaña
+            e.preventDefault();
             // Sin enlace de pago todavía: seguimos por el formulario con el plan ya escrito.
             document.getElementById('f-msg').value = 'Quiero comprar ' + currentPlan + '. ';
             document.getElementById('contacto').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });

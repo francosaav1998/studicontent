@@ -4,25 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Content Studio | El Workflow Definitivo de Generación de Contenido</title>
-    <meta name="description" content="Genera artículos, redes sociales y guiones con IA en minutos. Workflow replicable.">
-    <meta property="og:title" content="AI Content Studio | El Workflow Definitivo de Generación de Contenido">
-    <meta property="og:description" content="Genera artículos, redes sociales y guiones con IA en minutos. Workflow replicable.">
+    <title>StudioContent | Curso + aplicación para automatizar tu contenido con Claude</title>
+    <meta name="description" content="Aprende a crear y automatizar el contenido de tus redes con Claude. Curso paso a paso más la aplicación para gestionarlo todo, por $20 USD.">
+    <meta property="og:title" content="StudioContent | Automatiza tu contenido con Claude">
+    <meta property="og:description" content="Curso + aplicación para generar, editar y automatizar contenido para Instagram, YouTube y tu marca personal. $20 USD.">
     <meta property="og:type" content="product">
-    <meta property="og:url" content="https://tu-dominio.com/">
-    <meta property="og:image" content="https://tu-dominio.com/hero.webp">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="product:price:amount" content="12.99">
+    <meta property="product:price:amount" content="20.00">
     <meta property="product:price:currency" content="USD">
+    <meta property="og:image" content="hero.webp">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AI Content Studio | El Workflow Definitivo de Generación de Contenido">
-    <meta name="twitter:description" content="Genera artículos, redes sociales y guiones con IA en minutos.">
-    <meta name="twitter:image" content="https://tu-dominio.com/hero.webp">
-    <link rel="icon" type="image/png" href="hero.png">
+    <meta name="theme-color" content="#1F1E1D">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' shape-rendering='crispEdges'%3E%3Crect width='9' height='9' fill='%231F1E1D'/%3E%3Cpath fill='%23D97757' d='M4 0h1v9H4zM0 4h9v1H0zM3 3h3v3H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 
@@ -53,17 +48,12 @@
     {
         "@context": "https://schema.org",
         "@type": "Product",
-        "name": "AI Content Generation Workflow",
-        "image": "https://tu-dominio.com/hero.webp",
-        "description": "Genera artículos, redes sociales y guiones con IA en minutos. Workflow replicable.",
-        "brand": {
-            "@type": "Brand",
-            "name": "StudioContent"
-        },
+        "name": "StudioContent: Curso + Aplicación",
+        "description": "Curso paso a paso y aplicación para generar, editar y automatizar contenido para redes sociales con Claude.",
+        "brand": { "@type": "Brand", "name": "StudioContent" },
         "offers": {
             "@type": "Offer",
-            "url": "https://studiocontent-2.myshopify.com/checkouts/cn/hWNBkks9FLQfvspWNMtIeaUk/es-cl",
-            "price": "12.99",
+            "price": "20.00",
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock"
         }
@@ -72,494 +62,670 @@
 </head>
 
 <body>
-
-    <div class="ambient-bg"></div>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <div class="pixel-grid" aria-hidden="true"></div>
 
     <!-- NAVBAR -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-brand">
-            <div class="nav-logo-dot"></div>
-            <span class="nav-title">StudioContent</span>
-        </div>
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#resultados">Resultados</a></li>
-            <li><a href="#como-funciona">Cómo funciona</a></li>
-            <li><a href="#incluye">Qué incluye</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="privacidad.html">Privacidad</a></li>
-        </ul>
-        <a href="https://studiocontent-2.myshopify.com/checkouts/cn/hWNBkks9FLQfvspWNMtIeaUk/es-cl" target="_blank" class="nav-cta">Comprar</a>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">&#9776;</button>
-    </nav>
+    <header class="navbar" id="navbar">
+        <a href="#top" class="nav-brand" aria-label="StudioContent, inicio">
+            <canvas class="px" data-sprite="spark" style="--px:3px" aria-hidden="true"></canvas>
+            <span class="nav-title">Studio<b>Content</b></span>
+        </a>
+        <nav aria-label="Principal">
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#servicios">Qué harás</a></li>
+                <li><a href="#como-trabajo">Cómo funciona</a></li>
+                <li><a href="#muestras">Muestras</a></li>
+                <li><a href="#planes">Qué incluye</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+        <a href="#planes" class="btn btn-primary btn-sm nav-cta" data-cta="nav">Comprar · $20</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
 
-    <main>
+    <main id="main">
         <!-- HERO -->
-        <section class="hero reveal">
-            <div class="container">
-                <div class="hero-badge"><span class="live-dot"></span> automatiza tu contenido con ia</div>
-                <h1 class="hero-title">
-                    <span class="line accent">Contenido De Marca</span>
-                    <span class="line">En 10 Minutos Con IA</span>
-                    <span class="line accent">Flujos de trabajo</span>
-                </h1>
-                <p class="hero-subtitle">Desarrolla todo tu plan mensual de contenido con IA en minutos. Pasa de bloqueos creativos a resultados comerciales inmediatos.</p>
-                <div class="hero-actions">
-                    <a href="#comprar" class="btn btn-primary btn-lg">Adquiérelo hoy por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99</small></a>
-                </div>
-                <div class="hero-pills">
-                    <span class="hero-pill">SIN REDACTORES</span>
-                    <span class="hero-pill">SIN DISEÑADORES</span>
-                    <span class="hero-pill">SIN AGENCIA</span>
-                    <span class="hero-pill">SIN IMPROVISAR</span>
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="live-dot"></span> curso + aplicación · con claude</p>
+                    <h1 class="hero-title">
+                        Automatiza tu contenido con Claude.
+                        <span class="accent">Tú solo apruebas.</span>
+                    </h1>
+                    <p class="hero-subtitle">Un <strong>curso paso a paso</strong> y la <strong>aplicación</strong> donde Claude genera y ordena el contenido de tus redes, tu canal de YouTube y tu marca personal. Todo por <strong>$20 USD</strong>, pago único.</p>
+                    <div class="hero-actions">
+                        <a href="#contacto" class="btn btn-primary btn-lg" data-cta="hero"><span>Quiero el acceso por $20 <span class="caret" aria-hidden="true">_</span></span></a>
+                        <a href="#como-trabajo" class="btn btn-ghost btn-lg">Ver cómo funciona</a>
+                    </div>
+                    <ul class="hero-socials" aria-label="Redes en las que trabajo">
+                        <li><canvas class="px" data-sprite="instagram" style="--px:3px" aria-hidden="true"></canvas> Instagram</li>
+                        <li><canvas class="px" data-sprite="youtube" style="--px:3px" aria-hidden="true"></canvas> YouTube</li>
+                    </ul>
+                    <ul class="hero-pills" aria-label="Para quién es">
+                        <li>Sin experiencia previa</li>
+                        <li>Sin agencia</li>
+                        <li>Pago único</li>
+                    </ul>
                 </div>
 
-                <!-- Marquee -->
-                <div class="marquee-wrap">
-                    <div class="marquee-fade left"></div>
-                    <div class="marquee-fade right"></div>
-                    <div class="marquee-track">
-                        <div class="marquee-item"><picture><source srcset="img1.webp" type="image/webp"><img src="img1.png" alt="Creativo AI 1" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img2.webp" type="image/webp"><img src="img2.png" alt="Creativo AI 2" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img3.webp" type="image/webp"><img src="img3.png" alt="Creativo AI 3" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img4.webp" type="image/webp"><img src="img4.png" alt="Creativo AI 4" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img5.webp" type="image/webp"><img src="img5.png" alt="Creativo AI 5" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img6.webp" type="image/webp"><img src="img6.png" alt="Creativo AI 6" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img1.webp" type="image/webp"><img src="img1.png" alt="Creativo AI 1" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img2.webp" type="image/webp"><img src="img2.png" alt="Creativo AI 2" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img3.webp" type="image/webp"><img src="img3.png" alt="Creativo AI 3" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img4.webp" type="image/webp"><img src="img4.png" alt="Creativo AI 4" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img5.webp" type="image/webp"><img src="img5.png" alt="Creativo AI 5" loading="lazy"></picture></div>
-                        <div class="marquee-item"><picture><source srcset="img6.webp" type="image/webp"><img src="img6.png" alt="Creativo AI 6" loading="lazy"></picture></div>
+                <!-- Escena pixel: la mascota duerme mientras el sistema trabaja -->
+                <div class="hero-scene">
+                    <button class="mascot" id="mascot" type="button" aria-label="Despertar a la mascota">
+                        <span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>
+                        <span class="bubble" id="mascot-bubble" aria-live="polite">¡Hola! ¿Creamos algo?</span>
+                        <canvas class="px" id="mascot-canvas" data-sprite="sleep" aria-hidden="true"></canvas>
+                    </button>
+                    <div class="window">
+                        <div class="window-bar">
+                            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="window-title">tu-marca — contenido de la semana</span>
+                        </div>
+                        <ul class="queue" aria-label="Ejemplo de cola de contenido">
+                            <li class="done"><span class="check">✔</span> 12 guiones de Reels <em>listo</em></li>
+                            <li class="done"><span class="check">✔</span> 8 carruseles con tu tono <em>listo</em></li>
+                            <li class="done"><span class="check">✔</span> 4 videos editados y subtitulados <em>listo</em></li>
+                            <li class="working"><canvas class="px" data-sprite="spark" style="--px:2px" aria-hidden="true"></canvas> Programando publicaciones<span class="dots-anim" aria-hidden="true"></span></li>
+                        </ul>
+                        <p class="window-foot">Claude lo carga. Tú lo ves ordenado por canal.</p>
                     </div>
                 </div>
+            </div>
 
-                <p style="font-size:1rem;color:var(--text-secondary);max-width:700px;margin:20px auto 0;">Después de tu compra accedes a una plataforma donde te enseñamos paso a paso a crear workflows personalizados. Duplicas el sistema completo con un clic y lo adaptas a tu marca en minutos.</p>
-
-                <div style="margin-top:40px;text-align:center;">
-                    <h3 style="font-family:var(--font-heading);font-size:1.2rem;margin-bottom:8px;">Un sistema replicable para crear marketing</h3>
-                    <p style="color:var(--text-secondary);font-size:0.9rem;">Escribe tus posts en masa y produce campañas listas para web, ads y redes sociales.</p>
-                    <a href="#comprar" class="btn btn-primary" style="margin-top:16px;">Comprar hoy por $12.99 USD<br><small style="font-size:0.75rem;font-weight:400">Descuento del 70% hoy.</small></a>
+            <!-- Cinta de plataformas -->
+            <div class="ticker" aria-hidden="true">
+                <div class="ticker-track">
+                    <span>Instagram</span><i>✦</i><span>TikTok</span><i>✦</i><span>YouTube</span><i>✦</i><span>Shorts</span><i>✦</i><span>LinkedIn</span><i>✦</i><span>X</span><i>✦</i><span>Podcast</span><i>✦</i><span>Newsletter</span><i>✦</i>
+                    <span>Instagram</span><i>✦</i><span>TikTok</span><i>✦</i><span>YouTube</span><i>✦</i><span>Shorts</span><i>✦</i><span>LinkedIn</span><i>✦</i><span>X</span><i>✦</i><span>Podcast</span><i>✦</i><span>Newsletter</span><i>✦</i>
                 </div>
             </div>
         </section>
 
-        <!-- RESULTADOS -->
-        <section id="resultados" class="section-alt reveal">
+        <!-- REDES -->
+        <section id="redes" class="reveal">
             <div class="container">
                 <div class="section-header">
-                    <div class="section-tag">Resultados</div>
-                    <h2 class="section-title">Lo que puedes producir en menos de 15 minutos</h2>
-                    <p class="section-desc">Sube tu idea principal y obtén un set completo listo para blogs, Ads y redes sociales.</p>
+                    <p class="section-tag">// redes</p>
+                    <h2 class="section-title">Donde está tu audiencia: Instagram y YouTube.</h2>
+                    <p class="section-desc">Cada red pide su formato. Aprendes a sacar la pieza correcta para cada una a partir de la misma idea.</p>
+                </div>
+                <div class="socials">
+                    <article class="social ig">
+                        <canvas class="px" data-sprite="instagram" aria-hidden="true"></canvas>
+                        <div>
+                            <h3>Instagram</h3>
+                            <p>Reels con gancho en los primeros segundos, carruseles que se guardan e historias que mantienen viva tu cuenta toda la semana.</p>
+                            <ul class="tags"><li>Reels</li><li>Carruseles</li><li>Historias</li><li>Copys</li></ul>
+                        </div>
+                    </article>
+                    <article class="social yt">
+                        <canvas class="px" data-sprite="youtube" aria-hidden="true"></canvas>
+                        <div>
+                            <h3>YouTube</h3>
+                            <p>Videos largos con guion y estructura, títulos y miniaturas pensados para el clic, y Shorts recortados de cada video.</p>
+                            <ul class="tags"><li>Videos largos</li><li>Shorts</li><li>Títulos</li><li>Miniaturas</li></ul>
+                        </div>
+                    </article>
+                </div>
+                <p class="socials-note">El mismo sistema te sirve para TikTok, LinkedIn y X.</p>
+            </div>
+        </section>
+
+        <!-- QUÉ HARÁS -->
+        <section id="servicios" class="section-alt reveal">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">// qué harás</p>
+                    <h2 class="section-title">Todo lo que tu contenido necesita, en un solo sistema.</h2>
+                    <p class="section-desc">Esto es lo que aprendes en el curso y ejecutas desde la aplicación.</p>
                 </div>
 
-                <div class="bento-grid">
-                    <div class="bento-card span-2">
-                        <div class="bento-icon">&#9673;</div>
-                        <h3>Ecosistemas de Contenido</h3>
-                        <p>Genera múltiples publicaciones, reels e hilos adaptados a cada plataforma con un click.</p>
-                    </div>
-                    <div class="bento-card">
-                        <div class="bento-icon">&#9881;</div>
-                        <h3>Workflows automáticos</h3>
-                        <p>Crea contenido con IA para Instagram, Twitter y LinkedIn de forma coherente.</p>
-                    </div>
-                    <div class="bento-card">
-                        <div class="bento-icon">&#9733;</div>
-                        <h3>Estrategia de Marca</h3>
-                        <p>Define tu tono de voz y pilares de contenido con precisión quirúrgica.</p>
-                    </div>
-                    <div class="bento-card span-2">
-                        <div class="bento-icon">&#128197;</div>
-                        <h3>Crea tu calendario mensual en minutos con IA</h3>
-                        <p>Estructuras de copy que retienen a la audiencia, workflows con IA automatizados para crear piezas para todas tus redes sociales de manera profesional en tiempo récord.</p>
-                    </div>
-                </div>
-
-                <div style="text-align:center;margin-top:40px;">
-                    <a href="#comprar" class="btn btn-primary btn-lg">Adquiérelo hoy por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99</small></a>
+                <div class="bento">
+                    <article class="card span-2">
+                        <canvas class="px icon" data-sprite="doc" aria-hidden="true"></canvas>
+                        <h3>Generar contenido</h3>
+                        <p>Ideas, guiones, carruseles, hilos y copys con el tono de tu marca. Planificas un mes completo a partir de una sola conversación con Claude sobre tu negocio.</p>
+                        <ul class="tags"><li>Guiones</li><li>Carruseles</li><li>Copys</li><li>Calendario</li></ul>
+                    </article>
+                    <article class="card">
+                        <canvas class="px icon" data-sprite="film" aria-hidden="true"></canvas>
+                        <h3>Editar video</h3>
+                        <p>Cortes, subtítulos, ritmo y ganchos. De tu grabación en bruto a piezas listas para publicar.</p>
+                        <ul class="tags"><li>Reels</li><li>Shorts</li><li>Subtítulos</li></ul>
+                    </article>
+                    <article class="card">
+                        <canvas class="px icon" data-sprite="bot" aria-hidden="true"></canvas>
+                        <h3>Automatizar</h3>
+                        <p>Flujos que redactan, adaptan y dejan programado tu contenido en cada red sin que estés encima.</p>
+                        <ul class="tags"><li>Programación</li><li>Reutilización</li></ul>
+                    </article>
+                    <article class="card">
+                        <canvas class="px icon" data-sprite="play" aria-hidden="true"></canvas>
+                        <h3>Hacer crecer tu canal de YouTube</h3>
+                        <p>Ideas con potencial, títulos, guiones, miniaturas y capítulos. Y cada video largo convertido en clips cortos.</p>
+                        <ul class="tags"><li>Guion</li><li>Títulos</li><li>Clips</li></ul>
+                    </article>
+                    <article class="card">
+                        <canvas class="px icon" data-sprite="person" aria-hidden="true"></canvas>
+                        <h3>Construir tu marca personal</h3>
+                        <p>Defines tu voz, tus pilares y tu historia para que cada pieza suene a ti y no a una plantilla.</p>
+                        <ul class="tags"><li>Tono de voz</li><li>Pilares</li></ul>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- ESCALA TU CONTENIDO -->
-        <section class="reveal">
+        <!-- CÓMO FUNCIONA -->
+        <section id="como-trabajo" class="reveal">
+            <div class="container split">
+                <div>
+                    <p class="section-tag">// cómo funciona</p>
+                    <h2 class="section-title">De la compra a tu primer contenido, en cuatro pasos.</h2>
+                    <p class="section-desc left">No es apretar un botón y publicar lo que salga. Aprendes el proceso y la aplicación hace el trabajo pesado con Claude.</p>
+
+                    <ol class="steps">
+                        <li>
+                            <span class="step-n">01</span>
+                            <div>
+                                <h3>Compras y accedes</h3>
+                                <p>Un solo pago. Entras al curso y descargas la carpeta con la aplicación.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-n">02</span>
+                            <div>
+                                <h3>Despliegas y conectas</h3>
+                                <p>Despliegas el panel con tu propia clave. La skill de puesta en marcha te explica qué es vidIQ y cómo iniciar sesión en cada canal.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-n">03</span>
+                            <div>
+                                <h3>Claude produce con las skills</h3>
+                                <p>Claude lo gestiona todo mediante las skills y va cargando el contenido en el panel para que lo veas.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-n">04</span>
+                            <div>
+                                <h3>Revisas y ejecutas</h3>
+                                <p>Ves cada pieza, lanzas los videos y cada uno queda guardado en la carpeta de su canal.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- Terminal animada -->
+                <div class="terminal" id="terminal" aria-label="Demostración del flujo de trabajo">
+                    <div class="window-bar">
+                        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="window-title">claude — studio-content</span>
+                    </div>
+                    <div class="terminal-body" id="terminal-body" aria-hidden="true"></div>
+                    <noscript>
+                        <div class="terminal-body">
+                            <p class="t-cmd">&gt; analiza mi marca y mi audiencia</p>
+                            <p class="t-ok">✔ Tono de voz definido · 4 pilares de contenido</p>
+                            <p class="t-cmd">&gt; planifica 30 días de contenido</p>
+                            <p class="t-ok">✔ 30 ideas · 12 guiones · 8 carruseles</p>
+                        </div>
+                    </noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- MUESTRAS -->
+        <section id="muestras" class="reveal">
             <div class="container">
                 <div class="section-header">
-                    <div class="section-tag">Escalabilidad</div>
-                    <h2 class="section-title">Escala tu contenido sin perder calidad.</h2>
-                    <p class="section-desc">Produce más piezas de contenido a partir de una idea para tus redes sociales y campañas publicitarias sin sacrificar el tono de voz de tu marca.</p>
+                    <p class="section-tag">// muestras</p>
+                    <h2 class="section-title">Del flujo de trabajo a la pieza final.</h2>
+                    <p class="section-desc">Arriba, el resultado. Abajo, el sistema que lo produce una y otra vez con la misma calidad.</p>
                 </div>
-                <div class="value-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-                    <div class="glass value-card">
-                        <div class="icon" style="color:var(--accent-cyan);">&#10025;</div>
-                        <h4>Genera posteos, hilos y guiones con IA</h4>
-                    </div>
-                    <div class="glass value-card">
-                        <div class="icon" style="color:var(--accent-purple);">&#10025;</div>
-                        <h4>Cambia estilos o canales sin rehacer todo</h4>
-                    </div>
-                    <div class="glass value-card">
-                        <div class="icon" style="color:var(--accent-cyan);">&#10025;</div>
-                        <h4>Convierte blogs en reels listos para grabar</h4>
-                    </div>
+            </div>
+            <div class="marquee-wrap">
+                <div class="marquee-track">
+                    <div class="marquee-item"><img src="img1.webp" alt="Pieza de marca y el flujo que la genera" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item"><img src="img2.webp" alt="Muestra de contenido 2" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item"><img src="img3.webp" alt="Muestra de contenido 3" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item"><img src="img4.webp" alt="Secuencia de video y su flujo de producción" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item"><img src="img5.webp" alt="Muestra de contenido 5" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item"><img src="img6.webp" alt="Muestra de contenido 6" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item" aria-hidden="true"><img src="img1.webp" alt="" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item" aria-hidden="true"><img src="img2.webp" alt="" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item" aria-hidden="true"><img src="img3.webp" alt="" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item" aria-hidden="true"><img src="img4.webp" alt="" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item" aria-hidden="true"><img src="img5.webp" alt="" width="560" height="790" loading="lazy"></div>
+                    <div class="marquee-item" aria-hidden="true"><img src="img6.webp" alt="" width="560" height="790" loading="lazy"></div>
                 </div>
             </div>
         </section>
 
         <!-- COMPARATIVA -->
-        <section id="como-funciona" class="section-alt reveal">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-tag">El sistema</div>
-                    <h2 class="section-title">De "un entregable de 30 días" a producir tu campaña en 15 minutos.</h2>
-                    <p class="section-desc">Este workflow es un sistema replicable: subes tus ideas, sigues el flujo y generas un ecosistema comercial listo para vender.</p>
-                </div>
-
-                <div class="comparison-grid">
-                    <div class="comparison-card bad">
-                        <h3 style="color:#ef4444;">Dependiendo de agencias, redactores y mil variables</h3>
-                        <ul>
-                            <li>&#10007; Producción lenta: coordinar, agendar, esperar entregas.</li>
-                            <li>&#10007; Costoso: agencias, copys, community managers.</li>
-                            <li>&#10007; Inconsistencia: cada post se lee diferente.</li>
-                            <li>&#10007; Si algo no te gusta… toca repetir (más tiempo + más dinero).</li>
-                            <li>&#10007; Terminas publicando "lo que salió", no lo que querías.</li>
-                        </ul>
-                        <p class="conclusion" style="color:#ef4444;">Perder tu tiempo + dinero + retrasos + insatisfacción + estrés.</p>
-                    </div>
-                    <div class="comparison-card good">
-                        <h3 style="color:var(--accent-cyan);">Un sistema que produce sets comerciales</h3>
-                        <ul>
-                            <li>&#10003; Subes tu idea base + documento de tono de marca.</li>
-                            <li>&#10003; Generas un set completo listo (consistente y vendible).</li>
-                            <li>&#10003; Cambias enfoque o estilo sin rehacer de ceros.</li>
-                            <li>&#10003; Obtienes al instante los guiones y textos que quieras.</li>
-                            <li>&#10003; Resultado final: Recursos listos para tus Ads, redes y web.</li>
-                        </ul>
-                        <p class="conclusion gradient-text">Un sistema Pro hecho a tu gusto y medida listo para usar.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA MEDIO -->
-        <section class="reveal" style="text-align:center;">
-            <div class="container">
-                <h2 class="section-title" style="margin-bottom:16px;">Deja de publicar "lo que te dio tiempo", y empieza a publicar lo que sí quieres.</h2>
-                <p style="color:var(--text-secondary);max-width:600px;margin:0 auto 28px;">No necesitas experiencia previa. Puedes generar textos y guiones profesionales sin depender de agencias ni producción tradicional.</p>
-                <a href="#comprar" class="btn btn-primary btn-lg">Adquiérelo hoy por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99</small></a>
-
-                <h3 style="font-family:var(--font-heading);font-size:1.4rem;margin-top:60px;">Así conviertes una simple referencia en contenido que vende.</h3>
-                <p style="color:var(--text-secondary);max-width:600px;margin:12px auto;">No dependes de inspiración ni de suerte. Ejecutas un proceso claro que transforma referencias base en assets consistentes, escalables y listos.</p>
-                <p style="font-weight:600;margin-top:16px;">Cómo funciona la entrega: Compras &rarr; Recibes enlace privado &rarr; Duplicas el workflow &rarr; Lo ejecutas y editas cuando quieras.</p>
-            </div>
-        </section>
-
-        <!-- QUE INCLUYE -->
-        <section id="incluye" class="section-alt reveal">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-tag">Qué incluye</div>
-                    <h2 class="section-title">¿Qué estás comprando exactamente?</h2>
-                    <p style="color:var(--text-secondary);max-width:780px;margin:0 auto;font-size:1.05rem;line-height:1.75;">
-                        Estás comprando acceso a una <strong style="color:var(--text-primary);">plataforma de aprendizaje</strong> donde te enseñamos paso a paso a <strong style="color:var(--text-primary);">crear workflows con IA</strong> de forma profesional.
-                        Incluye workflows listos para que los <strong style="color:var(--text-primary);">copies con un solo clic</strong> e importes directamente a tu propio espacio de trabajo.
-                        Es <strong style="color:var(--text-primary);">formación + plantillas duplicables</strong>: aprendes el proceso y lo adaptas a tu marca.
-                    </p>
-                    <p class="disclaimer-muted" style="margin-top:18px;font-size:0.85rem;">
-                        *Este producto <strong>no incluye la suscripción</strong> a plataformas de IA de terceros (OpenAI, Claude, Midjourney, etc.). Tú debes contar con tu propia cuenta y créditos en las herramientas que elijas usar.
-                    </p>
-                </div>
-
-                <div class="value-grid">
-                    <div class="glass value-card">
-                        <div class="icon">&#127891;</div>
-                        <h4>Plataforma de Aprendizaje</h4>
-                        <p>Acceso a lecciones y video tutoriales donde aprendes a crear, personalizar y optimizar workflows con IA desde cero. No necesitas experiencia previa.</p>
-                    </div>
-                    <div class="glass value-card">
-                        <div class="icon">&#9889;</div>
-                        <h4>Workflows Listos para Copiar</h4>
-                        <p>Plantillas profesionales que duplicas con un clic y adaptas a tu marca. Sistemas reales, probados y listos para importar a tu espacio de trabajo.</p>
-                    </div>
-                    <div class="glass value-card">
-                        <div class="icon">&#128640;</div>
-                        <h4>Importación Rápida</h4>
-                        <p>Copia e importa cada workflow a tu propio entorno en segundos. Sin configuraciones complejas: abres, duplicas y empiezas a producir.</p>
-                    </div>
-                    <div class="glass value-card">
-                        <div class="icon">&#128736;</div>
-                        <h4>Creación Profesional de Workflows</h4>
-                        <p>Aprende a construir flujos de trabajo escalables para generar contenido, copy y campañas multi-plataforma con IA de forma consistente.</p>
-                    </div>
-                </div>
-
-                <!-- PRICING -->
-                <div id="comprar" class="glass pricing-card">
-                    <div class="pricing-badge">97% DE DESCUENTO — OFERTA LIMITADA</div>
-                    <h3 style="font-family:var(--font-heading);font-size:1.4rem;margin-bottom:4px;">AI Content Generation Workflow</h3>
-                    <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:12px;">Todo lo que necesitas para dominar la creación de contenido con IA</p>
-                    <div class="old-price">$39.99 USD</div>
-                    <div class="price">$12<small>.99 USD</small></div>
-                    <ul class="features-list">
-                        <li>Acceso inmediato a la plataforma de aprendizaje</li>
-                        <li>Workflows listos para copiar e importar</li>
-                        <li>Aprende a crear workflows profesionales con IA</li>
-                        <li>Video tutoriales paso a paso</li>
-                        <li>Guías de personalización para tu marca</li>
-                        <li>Acceso de por vida — pago único</li>
-                    </ul>
-                    <a href="https://studiocontent-2.myshopify.com/checkouts/cn/hWNBkks9FLQfvspWNMtIeaUk/es-cl" target="_blank" class="btn btn-primary btn-lg" style="width:100%;">Acceder ahora por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99 — Un solo pago</small></a>
-                    <p style="font-size:0.8rem;margin-top:14px;color:var(--text-secondary);">Acceso inmediato · Sin suscripción</p>
-                    <p class="disclaimer-muted" style="margin-top:10px;">*No incluye suscripción a herramientas de IA de terceros.</p>
-                </div>
-
-                <!-- STEPS -->
-                <div class="steps-row">
-                    <div class="step-item">
-                        <div class="step-number">1</div>
-                        <h4>Compras y accedes</h4>
-                        <p>Recibes acceso inmediato a la plataforma con todos los recursos listos.</p>
-                    </div>
-                    <div class="step-divider"></div>
-                    <div class="step-item">
-                        <div class="step-number">2</div>
-                        <h4>Aprendes y duplicas</h4>
-                        <p>Sigues las lecciones, duplicas los workflows con un clic y los personalizas.</p>
-                    </div>
-                    <div class="step-divider"></div>
-                    <div class="step-item">
-                        <div class="step-number">3</div>
-                        <h4>Produces y escalas</h4>
-                        <p>Generas contenido profesional en minutos para todas tus plataformas.</p>
-                    </div>
-                </div>
-
-                <div class="cta-banner">
-                    <p>Todo esto incluido por un precio menor a lo que cuesta un café al día.</p>
-                </div>
-
-                <div style="text-align:center;">
-                    <a href="#comprar" class="btn btn-primary btn-lg">Acceder ahora por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99</small></a>
-                </div>
-            </div>
-        </section>
-
-        <!-- TESTIMONIOS -->
-        <section class="reveal">
-            <div class="container">
-                <div class="section-header">
-                    <div class="section-tag">Testimonios</div>
-                    <h2 class="section-title">Lo que dicen cuando lo ejecutan y ven que el workflow entrega.</h2>
-                    <p class="section-desc">Un sistema duplicable que produce fotos comerciales. Estos son mensajes de gente que ya probaron el workflow.</p>
-                </div>
-
-                <div class="testimonials-grid">
-                    <div class="glass testimonial-card"><p>En una tarde saqué un mes de contenido completo para mis clientes.</p></div>
-                    <div class="glass testimonial-card"><p>La fidelidad del producto fue lo que me sorprendió. Realmente genera fotos de alta calidad.</p></div>
-                    <div class="glass testimonial-card"><p>Estuve buscando algo así hace meses gracias!!</p></div>
-                    <div class="glass testimonial-card"><p>Literalmente no puedo creer lo que hace la inteligencia artificial.</p></div>
-                    <div class="glass testimonial-card"><p>Antes dependía de sesiones, horarios, retoques… ahora en unos minutos saco mis recursos como yo quiera.</p></div>
-                </div>
-
-                <div style="text-align:center;">
-                    <a href="#comprar" class="btn btn-primary btn-lg">Adquiérelo hoy por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99</small></a>
-                </div>
-            </div>
-        </section>
-
-        <!-- RECAP + FAQ -->
         <section class="section-alt reveal">
             <div class="container">
-                <div class="glass" style="padding:40px;margin-bottom:60px;">
-                    <h2 class="section-title" style="text-align:center;">Esto es lo que recibes hoy para producir assets que venden.</h2>
-                    <p style="text-align:center;color:var(--text-secondary);margin-bottom:32px;">No es "un archivo". Es un sistema completo + bonos + acceso para mantenerlo actualizado. Todo listo para ejecutar.</p>
-                    <div class="recap-grid">
-                        <div class="recap-item"><h4>Workflow Ready to Use</h4><p>Template del sistema completo para generar tu contenido digital con consistencia y fidelidad.</p></div>
-                        <div class="recap-item"><h4>Content Style Replicator</h4><p>Replica referencias (Pinterest/brands) con prompts más precisos para lograr consistencia sin frustración.</p></div>
-                    </div>
-                    <p class="disclaimer-muted">*El pago de este producto no incluye la suscripción a herramientas de IA de terceros (OpenAI, Claude, Midjourney, etc.).</p>
-                    <div style="text-align:center;margin-top:24px;">
-                        <a href="#comprar" class="btn btn-primary">Obtener el sistema completo</a>
-                        <p style="font-size:0.8rem;margin-top:12px;color:var(--text-secondary);">Recurso premium: disponible al público por tiempo limitado.</p>
-                    </div>
+                <div class="section-header">
+                    <p class="section-tag">// antes y después</p>
+                    <h2 class="section-title">No pierdes clientes por falta de ideas. Los pierdes por no publicar.</h2>
                 </div>
-
-                <h2 class="section-title" style="text-align:center;font-size:2rem;margin-bottom:32px;">Esto es lo que puedes lograr con CERO experiencia con AI.</h2>
-                <div style="text-align:center;margin-bottom:50px;">
-                    <a href="#comprar" class="btn btn-primary btn-lg">Adquiérelo hoy por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99</small></a>
-                </div>
-
-                <!-- FAQ -->
-                <div id="faq">
-                    <div class="section-header">
-                        <div class="section-tag">FAQ</div>
-                        <h2 class="section-title">Preguntas frecuentes</h2>
-                        <p class="section-desc">Todo lo que necesitas saber antes de tomar la decisión.</p>
+                <div class="versus">
+                    <div class="versus-card bad">
+                        <h3>Hacerlo como siempre</h3>
+                        <ul>
+                            <li>Publicas cuando te da tiempo, o sea, casi nunca.</li>
+                            <li>Cada video te cuesta una tarde de edición.</li>
+                            <li>Agencias caras con entregas a 30 días.</li>
+                            <li>Cada post suena distinto al anterior.</li>
+                            <li>Un video largo se queda en un solo video.</li>
+                        </ul>
                     </div>
-                    <div class="faq-grid">
-                        <div class="glass faq-item">
-                            <h4>¿Necesito experiencia previa?</h4>
-                            <p>No, el sistema está diseñado paso a paso y te entrego la plantilla completa. Solo necesitas copiar el flujo y subir tus referencias.</p>
-                        </div>
-                        <div class="glass faq-item">
-                            <h4>¿Cuántos créditos o recursos IA gasta?</h4>
-                            <p>Dentro del tutorial hay todo un bloque dedicado a cómo generar este contenido balanceando la máxima calidad con el mínimo costo computacional (tokens o créditos de IA).</p>
-                        </div>
-                        <div class="glass faq-item">
-                            <h4>¿Es un solo pago?</h4>
-                            <p>Sí, el acceso al workflow, a tus tutoriales y a los bonos es tuyo para siempre con un único pago.</p>
-                        </div>
-                    </div>
-                    <div style="text-align:center;margin-top:36px;">
-                        <a href="#comprar" class="btn btn-primary btn-lg">Adquiérelo hoy por $12.99<br><small style="font-size:0.75rem;font-weight:400">Precio normal $39.99</small></a>
+                    <div class="versus-card good">
+                        <h3>Con tu sistema de contenido</h3>
+                        <ul>
+                            <li>Calendario del mes listo antes de que empiece.</li>
+                            <li>Videos editados y subtitulados sin tocar un editor.</li>
+                            <li>Cambias el enfoque sin rehacer todo desde cero.</li>
+                            <li>Una sola voz de marca en todas tus redes.</li>
+                            <li>Cada pieza larga se convierte en varios clips.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
-    
-    <!-- CTA POPUP MODAL -->
-    <div id="cta-modal" class="modal-overlay" aria-hidden="true">
-        <div class="modal-content">
-            <button class="modal-close" id="modal-close" aria-label="Cerrar">&times;</button>
-            <div class="modal-badge">Oferta limitada</div>
-            <h2 class="modal-title">Obtén el AI Content Workflow</h2>
-            <p class="modal-subtitle">Todo el sistema para generar contenido con IA en minutos.</p>
-            <div class="modal-price">
-                <span class="old-price">$39.99 USD</span>
-                <span class="current-price">$12.99 USD</span>
+
+        <!-- QUÉ INCLUYE -->
+        <section id="planes" class="reveal">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">// qué incluye</p>
+                    <h2 class="section-title">Un solo acceso. Todo adentro.</h2>
+                    <p class="section-desc">El curso te enseña el proceso y la aplicación te lo deja montado para usarlo desde el primer día.</p>
+                </div>
+                <div class="offer">
+                    <div class="offer-items">
+                        <article class="card">
+                            <canvas class="px icon" data-sprite="play" aria-hidden="true"></canvas>
+                            <h3>El curso</h3>
+                            <p>Lecciones paso a paso para crear, editar y automatizar contenido con Claude, desde cero.</p>
+                        </article>
+                        <article class="card">
+                            <canvas class="px icon" data-sprite="bot" aria-hidden="true"></canvas>
+                            <h3>La aplicación</h3>
+                            <p>Una carpeta con el panel, lista para desplegar con tu propia clave. Es tu orden visual: ahí ves el contenido que Claude va cargando, con cada video en la carpeta de su canal.</p>
+                        </article>
+                        <article class="card">
+                            <canvas class="px icon" data-sprite="doc" aria-hidden="true"></canvas>
+                            <h3>Las skills de Claude</h3>
+                            <p>El motor de todo: con ellas Claude gestiona el trabajo completo. La primera te explica qué es vidIQ y cómo iniciar sesión en cada canal.</p>
+                        </article>
+                    </div>
+
+                    <article class="plan featured offer-price" data-plan-card="Curso + Aplicación">
+                        <p class="plan-badge">Acceso completo</p>
+                        <h3>Curso + Aplicación</h3>
+                        <p class="price">$20 <small>USD · pago único</small></p>
+                        <ul>
+                            <li>Acceso al curso completo</li>
+                            <li>Carpeta con el panel, lista para desplegar</li>
+                            <li>Skills para que Claude lo gestione todo</li>
+                            <li>Cada video ordenado en la carpeta de su canal</li>
+                            <li>Puesta en marcha con vidIQ, canal por canal</li>
+                                                    </ul>
+                        <a href="#contacto" class="btn btn-primary btn-lg" data-cta="oferta"><span>Agregar al carrito <span class="caret" aria-hidden="true">_</span></span></a>
+                        <p class="offer-note">*No incluye las suscripciones a herramientas de terceros (Claude, vidIQ u otras). Necesitas tus propias cuentas y tu propia clave.</p>
+                    </article>
+                </div>
             </div>
-            <ul class="modal-features">
-                <li>Acceso inmediato a la plataforma de aprendizaje</li>
-                <li>Workflows listos para copiar e importar</li>
-                <li>Aprende a crear workflows profesionales con IA</li>
-                <li>Acceso de por vida — pago único</li>
-            </ul>
-            <a id="modal-checkout" href="https://studiocontent-2.myshopify.com/checkouts/cn/hWNBkks9FLQfvspWNMtIeaUk/es-cl" target="_blank" class="btn btn-primary btn-lg modal-cta">Ir al checkout</a>
-            <p class="modal-note">Pago seguro vía Shopify · Acceso inmediato</p>
-            <p class="modal-disclaimer">*El precio no incluye la suscripción a herramientas de IA de terceros (OpenAI, Claude, etc.). Debes contar con tu propia cuenta.</p>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section-alt reveal">
+            <div class="container narrow">
+                <div class="section-header">
+                    <p class="section-tag">// faq</p>
+                    <h2 class="section-title">Preguntas frecuentes</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>¿Qué recibo exactamente por $20?</summary>
+                        <p>Acceso al curso, la carpeta con la aplicación (el panel) para desplegarla con tu propia clave y las skills con las que Claude gestiona todo el contenido.</p>
+                    </details>
+                    <details>
+                        <summary>¿Es un solo pago?</summary>
+                        <p>Sí. Pagas $20 USD una sola vez, sin mensualidades.</p>
+                    </details>
+                    <details>
+                        <summary>¿Cómo recibo la aplicación?</summary>
+                        <p>Como una carpeta con el panel. El curso te muestra cómo desplegarla y dónde poner tu clave para que quede funcionando con tus cuentas.</p>
+                    </details>
+                    <details>
+                        <summary>¿Qué hace el panel y qué hace Claude?</summary>
+                        <p>Claude hace el trabajo mediante las skills: genera el contenido y lo va cargando. El panel es el orden visual: ahí lo ves, ejecutas los videos y encuentras cada uno en la carpeta de su canal.</p>
+                    </details>
+                    <details>
+                        <summary>¿Necesito experiencia previa?</summary>
+                        <p>No. El curso empieza desde cero y la skill te lleva paso a paso para dejar todo conectado.</p>
+                    </details>
+                    <details>
+                        <summary>¿Incluye la suscripción a Claude o a vidIQ?</summary>
+                        <p>No. El precio cubre el curso y la aplicación. Las herramientas de terceros, como Claude o vidIQ, las contratas tú con tu propia cuenta.</p>
+                    </details>
+                    <details>
+                        <summary>¿Cómo conecto mis canales?</summary>
+                        <p>La skill de puesta en marcha te explica qué es vidIQ y te indica cómo iniciar sesión en cada canal, uno a la vez.</p>
+                    </details>
+                    <details>
+                        <summary>¿El contenido va a sonar a robot?</summary>
+                        <p>No, si sigues el proceso: primero defines tu tono de voz con ejemplos tuyos y tú apruebas cada pieza antes de publicarla.</p>
+                    </details>
+                    <details>
+                        <summary>¿Para qué redes sirve?</summary>
+                        <p>Está pensado sobre todo para Instagram y YouTube (videos largos y Shorts), y el mismo sistema se adapta a TikTok, LinkedIn y X.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="reveal">
+            <div class="container contact">
+                <div class="contact-copy">
+                    <canvas class="px" data-sprite="awake" style="--px:7px" aria-hidden="true"></canvas>
+                    <h2 class="section-title">¿Dudas antes de comprar?</h2>
+                    <p class="section-desc left">Escríbeme y te respondo. Cuéntame qué redes usas y qué quieres lograr.</p>
+                </div>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <label for="f-name">Tu nombre o marca</label>
+                    <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Ej: Café Lumbre">
+
+                    <fieldset>
+                        <legend>¿Qué te interesa?</legend>
+                        <div class="chips">
+                            <label><input type="checkbox" name="need" value="Generación de contenido"><span>Contenido</span></label>
+                            <label><input type="checkbox" name="need" value="Edición de video"><span>Edición de video</span></label>
+                            <label><input type="checkbox" name="need" value="Automatización"><span>Automatización</span></label>
+                            <label><input type="checkbox" name="need" value="Canal de YouTube"><span>YouTube</span></label>
+                            <label><input type="checkbox" name="need" value="Marca personal"><span>Marca personal</span></label>
+                        </div>
+                    </fieldset>
+
+                    <label for="f-msg">Cuéntame un poco más <small>(opcional)</small></label>
+                    <textarea id="f-msg" name="msg" rows="3" placeholder="Redes que usas, cuánto publicas hoy, tu objetivo…"></textarea>
+
+                    <p class="form-error" id="form-error" role="alert" hidden>Escribe tu nombre o el de tu marca para continuar.</p>
+                    <button type="submit" class="btn btn-primary btn-lg"><span>Enviar mi pregunta <span class="caret" aria-hidden="true">_</span></span></button>
+                    <p class="form-note">Se abre tu correo o WhatsApp con el mensaje ya escrito.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- CARRITO (pop-up) -->
+    <dialog class="cart" id="cart" aria-labelledby="cart-title">
+        <div class="window-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="window-title">carrito — studio-content</span>
+            <button type="button" class="cart-close" id="cart-close" aria-label="Cerrar carrito">×</button>
         </div>
+        <div class="cart-body">
+            <div class="cart-head">
+                <canvas class="px" data-sprite="awake" style="--px:4px" aria-hidden="true"></canvas>
+                <h2 id="cart-title">Tu carrito</h2>
+            </div>
+
+            <fieldset class="cart-plans">
+                <legend>Producto</legend>
+                <div id="cart-options"></div>
+            </fieldset>
+
+            <p class="cart-label">Incluye</p>
+            <ul class="cart-includes" id="cart-includes"></ul>
+
+            <div class="cart-total">
+                <span>Total · pago único</span>
+                <strong id="cart-total">—</strong>
+            </div>
+
+            <a href="#contacto" class="btn btn-primary btn-lg" id="cart-pay"><span><span id="cart-pay-label">Ir al pago</span> <span class="caret" aria-hidden="true">_</span></span></a>
+            <p class="cart-note" id="cart-note"></p>
+        </div>
+    </dialog>
+
+    <!-- La mascota cruza la pantalla antes del footer -->
+    <div class="walker" aria-hidden="true">
+        <canvas class="px" data-sprite="walk" style="--px:4px"></canvas>
     </div>
-</main>
 
     <footer>
-        <div class="container">
-            <div class="footer-brand" style="display:flex;align-items:center;justify-content:center;gap:8px;">
-                <div class="nav-logo-dot"></div>
-                Studio<span class="gradient-text">Content</span>
-            </div>
-            <p style="color:var(--text-secondary);font-size:0.9rem;">&copy; 2026 AI Content Studio. Todos los derechos reservados.</p>
-            <p style="margin-top:8px;">
-                <a href="privacidad.html">Política de Privacidad y Eliminación de Datos</a>
-            </p>
-            <p class="disclaimer-muted" style="margin-top:12px;font-size:0.7rem;">*El precio del producto no incluye la suscripción a herramientas de IA de terceros.</p>
+        <div class="container footer-inner">
+            <p class="footer-brand">Studio<b>Content</b></p>
+            <p>Curso y aplicación para automatizar tu contenido con Claude.</p>
+            <p><a href="mailto:contacto@studiocontent.net">contacto@studiocontent.net</a> · <a href="privacidad.html">Privacidad y eliminación de datos</a></p>
+            <p class="legal">&copy; 2026 StudioContent. Producto independiente: no afiliado ni respaldado por Anthropic ni por vidIQ. Claude es una marca de Anthropic, PBC. El precio no incluye suscripciones a herramientas de terceros.</p>
         </div>
     </footer>
 
+    <script src="pixel.js"></script>
     <script>
-        // Navbar scroll effect
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            navbar.classList.toggle('scrolled', window.scrollY > 50);
-        });
+        /* ---------- Configuración de contacto ----------
+           Pon tu número con código de país y sin signos (ej: '56912345678').
+           Si lo dejas vacío, el formulario abre un correo a CONTACT_EMAIL. */
+        const WHATSAPP_NUMBER = '';
+        const CONTACT_EMAIL = 'contacto@studiocontent.net';
 
-        // Mobile menu toggle
+        const track = (event, data) => { if (typeof fbq === 'function') fbq('track', event, data || {}); };
+
+        /* Navbar */
+        const navbar = document.getElementById('navbar');
+        const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 24);
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
         const menuToggle = document.getElementById('menu-toggle');
         const navLinks = document.getElementById('nav-links');
-        menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('open');
-        });
-        document.querySelectorAll('#nav-links a').forEach(link => {
-            link.addEventListener('click', () => navLinks.classList.remove('open'));
-        });
+        const setMenu = open => {
+            navLinks.classList.toggle('open', open);
+            menuToggle.classList.toggle('open', open);
+            menuToggle.setAttribute('aria-expanded', String(open));
+            menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+        };
+        menuToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+        navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-        // Scroll reveal
-        const revealObserver = new IntersectionObserver((entries) => {
+        /* Aparición al hacer scroll */
+        const reveal = new IntersectionObserver(entries => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('revealed');
-                    revealObserver.unobserve(entry.target);
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('revealed');
+                reveal.unobserve(entry.target);
+            });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.reveal').forEach(el => reveal.observe(el));
+
+        /* Mascota: duerme hasta que la tocas */
+        const mascot = document.getElementById('mascot');
+        const mascotCanvas = document.getElementById('mascot-canvas');
+        const bubble = document.getElementById('mascot-bubble');
+        const lines = ['¡Hola! ¿Creamos algo?', 'Ya tengo 30 ideas para ti.', '¿Grabamos un Reel hoy?', 'Tú apruebas, yo publico.'];
+        let lineIndex = 0, sleepTimer;
+        const wake = () => {
+            clearTimeout(sleepTimer);
+            if (!mascot.classList.contains('awake')) {
+                bubble.textContent = lines[lineIndex++ % lines.length];
+                mascot.classList.add('awake');
+                Pixel.setSprite(mascotCanvas, 'awake');
+            }
+        };
+        const sleepSoon = () => {
+            clearTimeout(sleepTimer);
+            sleepTimer = setTimeout(() => {
+                mascot.classList.remove('awake');
+                Pixel.setSprite(mascotCanvas, 'sleep');
+            }, 2600);
+        };
+        mascot.addEventListener('pointerenter', wake);
+        mascot.addEventListener('pointerleave', sleepSoon);
+        mascot.addEventListener('focus', wake);
+        mascot.addEventListener('blur', sleepSoon);
+        mascot.addEventListener('click', () => { mascot.classList.remove('awake'); wake(); sleepSoon(); });
+
+        /* Terminal que se escribe sola */
+        const SCRIPT = [
+            { cmd: 'analiza mi marca y mi audiencia', out: ['Tono de voz definido', '4 pilares de contenido'] },
+            { cmd: 'planifica 30 días de contenido', out: ['30 ideas con gancho', '12 guiones · 8 carruseles'] },
+            { cmd: 'edita los videos de esta semana', out: ['4 Reels cortados y subtitulados', '9 clips desde el video largo'] },
+            { cmd: 'programa todo en mis redes', out: ['Instagram · TikTok · YouTube', 'Listo. Te aviso para aprobar.'] }
+        ];
+        const termBody = document.getElementById('terminal-body');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const wait = ms => new Promise(r => setTimeout(r, ms));
+        const line = (cls, text) => {
+            const p = document.createElement('p');
+            p.className = cls;
+            p.textContent = text;
+            termBody.appendChild(p);
+            return p;
+        };
+        async function runTerminal() {
+            if (reduceMotion) {
+                SCRIPT.forEach(s => { line('t-cmd', '> ' + s.cmd); s.out.forEach(o => line('t-ok', '✔ ' + o)); });
+                return;
+            }
+            while (true) {
+                termBody.textContent = '';
+                for (const step of SCRIPT) {
+                    const p = line('t-cmd typing', '> ');
+                    for (const ch of step.cmd) { p.textContent += ch; await wait(32); }
+                    p.classList.remove('typing');
+                    const think = line('t-think', 'pensando…');
+                    await wait(700);
+                    think.remove();
+                    for (const o of step.out) { line('t-ok', '✔ ' + o); await wait(260); }
+                    await wait(500);
                 }
+                line('t-cmd typing', '> ');
+                await wait(4200);
+            }
+        }
+        const termObserver = new IntersectionObserver(entries => {
+            if (entries.some(e => e.isIntersecting)) { termObserver.disconnect(); runTerminal(); }
+        }, { threshold: 0.3 });
+        termObserver.observe(document.getElementById('terminal'));
+
+        /* ---------- Carrito ----------
+           Por cada plan: price (número en USD) y checkout (enlace de pago de Shopify, Stripe, etc.).
+           Mientras un plan no tenga checkout, "Ir al pago" lleva al formulario para cotizar. */
+        const CURRENCY = 'USD';
+        const PLANS = {
+            'Curso + Aplicación': { price: 20, checkout: '' }
+        };
+
+        const cart = document.getElementById('cart');
+        const cartOptions = document.getElementById('cart-options');
+        const cartIncludes = document.getElementById('cart-includes');
+        const cartTotal = document.getElementById('cart-total');
+        const cartPay = document.getElementById('cart-pay');
+        const cartPayLabel = document.getElementById('cart-pay-label');
+        const cartNote = document.getElementById('cart-note');
+        let currentPlan = 'Curso + Aplicación';
+
+        const priceText = plan => PLANS[plan].price ? '$' + PLANS[plan].price + ' ' + CURRENCY : 'A cotizar';
+        const pixelData = plan => {
+            const data = { content_name: plan, content_type: 'product', content_ids: [plan] };
+            if (PLANS[plan].price) { data.value = PLANS[plan].price; data.currency = CURRENCY; }
+            return data;
+        };
+
+        Object.keys(PLANS).forEach((plan, i) => {
+            const label = document.createElement('label');
+            label.className = 'cart-option';
+            label.innerHTML = '<input type="radio" name="cart-plan"><span class="cart-option-name"></span><span class="cart-option-price"></span>';
+            label.querySelector('input').value = plan;
+            label.querySelector('.cart-option-name').textContent = plan;
+            label.querySelector('.cart-option-price').textContent = priceText(plan);
+            label.querySelector('input').addEventListener('change', () => selectPlan(plan));
+            cartOptions.appendChild(label);
+        });
+
+        function selectPlan(plan) {
+            currentPlan = plan;
+            cartOptions.querySelectorAll('input').forEach(input => { input.checked = input.value === plan; });
+            const card = document.querySelector('[data-plan-card="' + plan + '"]');
+            cartIncludes.textContent = '';
+            card.querySelectorAll('li').forEach(li => {
+                const item = document.createElement('li');
+                item.textContent = li.textContent;
+                cartIncludes.appendChild(item);
             });
-        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-
-        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-        // Checkout configuration
-        const CHECKOUT_URL = 'https://studiocontent-2.myshopify.com/checkouts/cn/hWNBkks9FLQfvspWNMtIeaUk/es-cl';
-
-        // CTA Popup Logic + Meta Pixel AddToCart
-        const modal = document.getElementById('cta-modal');
-        const modalClose = document.getElementById('modal-close');
-        const modalCheckout = document.getElementById('modal-checkout');
-
-        function openModal() {
-            modal.classList.add('active');
-            modal.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
-
-            // Meta Pixel - AddToCart event
-            if (typeof fbq === 'function') {
-                fbq('track', 'AddToCart', {
-                    content_name: 'AI Content Generation Workflow',
-                    content_type: 'product',
-                    content_ids: ['studiocontent-workflow-001'],
-                    value: 12.99,
-                    currency: 'USD'
-                });
-            }
+            cartTotal.textContent = priceText(plan);
+            const hasCheckout = Boolean(PLANS[plan].checkout);
+            cartPayLabel.textContent = 'Ir al pago';
+            cartNote.textContent = hasCheckout
+                ? 'Pago único y seguro. Recibes tu acceso apenas se confirma.'
+                : 'Pasarela de pago en configuración: por ahora te llevo al formulario para coordinar tu acceso.';
         }
 
-        function closeModal() {
-            modal.classList.remove('active');
-            modal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
+        function openCart(plan, source) {
+            selectPlan(PLANS[plan] ? plan : currentPlan);
+            if (typeof cart.showModal === 'function') cart.showModal(); else cart.setAttribute('open', '');
+            track('AddToCart', Object.assign({ source: source }, pixelData(currentPlan)));
         }
+        const closeCart = () => cart.close ? cart.close() : cart.removeAttribute('open');
 
-        // Bind all CTA buttons to open modal instead of direct checkout
-        document.querySelectorAll('a[href^="http"], a[href^="#comprar"]').forEach(link => {
-            if (link.id === 'modal-checkout') return; // exclude modal checkout button
-            const href = link.getAttribute('href') || '';
-            const text = link.textContent.toLowerCase();
-            const isCta = href.includes('checkouts') || href === '#comprar' || text.includes('comprar') || text.includes('adquirir') || text.includes('acceder') || text.includes('obtener');
-            if (isCta) {
-                link.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    openModal();
-                });
-            }
-        });
-
-        modalClose.addEventListener('click', closeModal);
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeModal();
-        });
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
-        });
-
-        // Track InitiateCheckout when user clicks "Ir al checkout" inside modal
-        modalCheckout.addEventListener('click', function() {
-            if (typeof fbq === 'function') {
-                fbq('track', 'InitiateCheckout', {
-                    content_name: 'AI Content Generation Workflow',
-                    content_type: 'product',
-                    content_ids: ['studiocontent-workflow-001'],
-                    value: 12.99,
-                    currency: 'USD',
-                    num_items: 1
-                });
-            }
-        });
-
-        // Smooth scroll for anchor links (exclude #comprar now handled by modal)
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                if (this.getAttribute('href') === '#comprar') return;
+        document.querySelectorAll('[data-cta]').forEach(link => {
+            link.addEventListener('click', e => {
                 e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) target.scrollIntoView({ behavior: 'smooth' });
+                openCart(link.dataset.plan, link.dataset.cta);
             });
+        });
+        document.getElementById('cart-close').addEventListener('click', closeCart);
+        cart.addEventListener('click', e => { if (e.target === cart) closeCart(); });
+
+        cartPay.addEventListener('click', e => {
+            e.preventDefault();
+            const plan = PLANS[currentPlan];
+            track('InitiateCheckout', Object.assign({ num_items: 1 }, pixelData(currentPlan)));
+            closeCart();
+            if (plan.checkout) {
+                window.open(plan.checkout, '_blank', 'noopener');
+                return;
+            }
+            // Sin enlace de pago todavía: seguimos por el formulario con el plan ya escrito.
+            document.getElementById('f-msg').value = 'Quiero comprar ' + currentPlan + '. ';
+            document.getElementById('contacto').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+            document.getElementById('f-name').focus({ preventScroll: true });
+        });
+
+        /* Formulario → WhatsApp o correo con el mensaje armado */
+        const form = document.getElementById('contact-form');
+        const formError = document.getElementById('form-error');
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            const name = form.name.value.trim();
+            if (!name) {
+                formError.hidden = false;
+                form.name.focus();
+                return;
+            }
+            formError.hidden = true;
+            const needs = [...form.querySelectorAll('input[name="need"]:checked')].map(i => i.value);
+            const msg = form.msg.value.trim();
+            const text = [
+                'Hola, soy ' + name + '.',
+                needs.length ? 'Me interesa: ' + needs.join(', ') + '.' : '',
+                msg
+            ].filter(Boolean).join('\n');
+
+            track('Lead', { content_name: 'Formulario de contacto', content_category: needs.join(', ') });
+
+            const url = WHATSAPP_NUMBER
+                ? 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text)
+                : 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Consulta sobre el Curso + Aplicación') + '&body=' + encodeURIComponent(text);
+            window.open(url, WHATSAPP_NUMBER ? '_blank' : '_self', 'noopener');
         });
     </script>
 </body>
